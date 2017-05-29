@@ -15,26 +15,21 @@ I want to use Telegram Bot API in order to retrieve the posts from those channel
 **Potential Human Users:**
 
 1. Super Admin
-2. Channel Admins
-3. Regular Users
+2. Regular Users
 
 **Accomplished goals for each type of user**
 
 1. Super Admin:
 * having control over thousands of telegram channels.
-2. Channel Admins:
-* get feedback from the channel members on each post.
-3. Regular Users:
+2. Regular Users:
 * give feedback on each channel post.
 * read other members feedback for a channel post.
 * maintain their favorite channels in one place.
 
 **User relations with other users**
 1. Super Admin
-* add/update/delete/suspend channel admins or regular users.
-2. Channel Admin
-* add/update/delete/suspend channel members who are considered as regular users, just for their own channel.
-3. Regular user
+* add/update/delete/suspend regular users.
+2. Regular user
 * give feedback/comments for other regular users' comments on each channel post.
 
 **User relations with other domain objects**
@@ -43,12 +38,7 @@ I want to use Telegram Bot API in order to retrieve the posts from those channel
 * delete channel posts.
 * add/delete comments.
 
-2. Channel Admin
-* adds/deletes/updates/suspends his own channel.
-* delete channel post.
-* add/delete comment.
-
-3 Regular user
+2. Regular user
 * add/delete their own comments on channel posts in any channel.
 
 **Domain object relations with other domain objects**
