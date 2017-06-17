@@ -1,4 +1,4 @@
-Here is the [link](https://erahiminasab.herokuapp.com/poc/)for POC.
+Here is the [link](https://erahiminasab.herokuapp.com/poc/) for POC.
 
 For all those Telegram Channels which has my telegram bot (@feeds_bot) as one of the Channel admins, my APP asks for their updates (new channel posts) periodically and saves the information in db according to the data model.
 
