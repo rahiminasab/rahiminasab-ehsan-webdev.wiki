@@ -1,6 +1,6 @@
 **Problem Statement:**
 
-Telegram is a messaging app which is very popular and in Iran and has millions of users there. Telegram has many features, of which I am interested in Telegram channels. A user can create a channel in which he can post any text/image/video or ... of any topic of his own interest. Other users can join a channel as audiences and they can only read the posts and there can be no social interactions like commenting on each post. 
+Telegram is a messaging app which is very popular and in Iran and has millions of users there. Telegram has many features, of which the one that I am interested in is Telegram channels. A user can create a channel in which he can post any text/image/video or ... of any topic of his own interest. Other users can join a channel as audiences and they can only read the posts and there can be no social interactions like commenting on each post. 
 
 **Solution:**
 
