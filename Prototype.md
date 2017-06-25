@@ -4,6 +4,7 @@ User to User relation:
    A user can navigate to other users' profile pages from two places.
    a) by clicking on a user link at top of a posted comment.
    b) by clicking on a user link who is listed in the 'following' list of another or same user.
+   Then at top left side of profile cover, there is a bookmark icon which by clicking on it, user can follow or unfollow another user.
 
 2) Each user (except anonymous) can comment under other users' comments.
    a) a user can comment on another user's comment by clicking on the comment icon at bottom-right of the comment container, and then using the provided text input for writing and posting his comment.
